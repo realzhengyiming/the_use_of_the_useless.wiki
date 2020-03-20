@@ -1,0 +1,3 @@
+选择无用状态而实现的对生命的保全。“无用之用”一说出自《庄子》，“无用”是庄子（前369？-前286）提出的一种保全生命的处世态度。庄子认为，一个能力出众的人会被要求承担更多职责，因而也面临更多困难与危险。这会对身体和心灵造成伤害。只有舍弃进取、有为的意愿，向世人展现出自己的无用，才能避开人世间的各种危险，从而保全自己的生命。
+This term means choosing to be useless to realize the preservation of life. Originating in Zhuangzi, choosing to appear useless is a way advocated by Zhuangzi (369?-286BC) for preserving one’s life. He said that very able people are often required to shoulder many responsibilities, which will result in greater difficulties and dangers harmful to their physical and mental health. Zhuangzi concluded that only by giving up the desire to advance or become useful, showing instead how useless one is, can one avoid the perils of the human world and therefore preserve one’s life.
+😁
